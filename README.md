@@ -34,7 +34,7 @@ The notebook demonstrates professional ML engineering practices on structured ta
 
 | Model                  | Accuracy | Precision | Recall | F1-Score | AUC    |
 |-----------------------|----------|-----------|--------|----------|--------|
-| **Random Forest**     | 0.7867   | 0.5164    | 0.5693 | 0.5415   | 0.7836 |
+| **Random Forest**     | 0.7943   | 0.5343    | 0.5512 | 0.5426   | 0.7873 |
 | HistGradientBoosting  | 0.7630   | 0.4740    | 0.6461 | 0.5468   | 0.7900 |
 | XGBoost               | 0.7623   | 0.4730    | 0.6461 | 0.5461   | 0.7870 |
 | CatBoost              | 0.7663   | 0.4794    | 0.6476 | 0.5509   | 0.7873 |
